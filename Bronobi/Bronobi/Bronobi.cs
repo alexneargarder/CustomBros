@@ -186,7 +186,7 @@ namespace BronobiMod
             }
             catch(Exception ex)
             {
-                BMLogger.ExceptionLog(ex);
+                BMLogger.Log(ex);
             }
         }
 

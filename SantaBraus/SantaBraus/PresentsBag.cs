@@ -56,7 +56,7 @@ namespace SantaBrausMod
             }
             catch (Exception ex)
             {
-                BMLogger.ExceptionLog(ex);
+                BMLogger.Log(ex);
             }
         }
     }

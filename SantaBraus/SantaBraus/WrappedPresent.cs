@@ -26,7 +26,7 @@ namespace SantaBrausMod.Presents
 			}
 			catch (Exception e)
 			{
-				BMLogger.ExceptionLog(e);
+				BMLogger.Log(e);
 			}
 		}
 

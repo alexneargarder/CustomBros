@@ -72,11 +72,8 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Abilities\AutoReflect.cs" />
-    <Compile Include="Abilities\MindControlWaveAbility.cs" />
     <Compile Include="Bronobi.cs" />
     <Compile Include="BronobiForceWave.cs" />
-    <Compile Include="Abilities\ForceWave.cs" />
     <Compile Include="BronobiGhost.cs" />
     <Compile Include="Config.cs" />
     <Compile Include="MindControlEffect.cs" />

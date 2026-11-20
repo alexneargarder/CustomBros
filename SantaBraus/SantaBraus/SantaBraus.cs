@@ -56,7 +56,7 @@ namespace SantaBrausMod
             }
             catch(Exception ex)
             {
-                BMLogger.ExceptionLog(ex);
+                BMLogger.Log(ex);
             }
 
             base.Awake();
@@ -164,7 +164,7 @@ namespace SantaBrausMod
             {
                 BroMakerUtilities.SetSpecialMaterials(playerNum, _specialsIcons.ToList(), CurrentSpecialMaterialOffset, CurrentSpecialMaterialSpacing);
             }
-            catch (Exception ex) { BMLogger.ExceptionLog(ex); }
+            catch (Exception ex) { BMLogger.Log(ex); }
         }
 
         public void AssignGunPresent(IPresentGun presentGun)

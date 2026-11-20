@@ -13,8 +13,6 @@
       "y": -1
     }
   },
-  "abilities": {
-  },
   "beforeAwake": {
     "_jumpForce": 300,
     "speed": 130,
