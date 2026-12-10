@@ -20,6 +20,7 @@
     "canChimneyFlip": true,
     "gunGrabSprite": "Bronobi_gun_grab_anim.png",
     "originalSpecialAmmo": 2,
+    "gunSpriteHangingFrame": 6,
 
     "_waveTexture": "BronobiForceWave.png",
     "_controlTime": 10

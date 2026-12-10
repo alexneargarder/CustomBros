@@ -41,6 +41,7 @@
           "originalSpecialAmmo": 6,
           "fireRate": 0.08,
           "canChimneyFlip": true,
+          "turnAroundWhhileUsingSpecials": true,
           "meleeType": 8
       },
       "afterAwake": {},
