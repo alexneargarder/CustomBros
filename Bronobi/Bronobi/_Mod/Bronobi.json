@@ -67,7 +67,7 @@
     },
     "spriteRect": {
       "x": 0.0,
-      "y": 0.0,
+      "y": 256.0,
       "width": 256,
       "height": 256
     },
@@ -78,7 +78,7 @@
     "spriteAnimRateFramesWidth": {
       "FrameRate": 0.08,
       "TotalFrames": 6,
-      "FrameWidth": 42.5
+      "FrameWidth": 256
     },
     "barkPath": "Bronobi.wav",
     "playDefaultFanfare": true,
